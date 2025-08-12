@@ -1,0 +1,56 @@
+*{
+    margin: 1.5%;
+    margin-top: 0%;
+}
+.Header {
+    text-align: center;
+    border-style: solid;
+    height: 15vh;
+    color: blue;
+    
+}
+.Nav {
+    border-style: solid;
+    height: 10vh;
+    color: blueviolet;
+}
+.Article {
+    border-style: solid;
+    height: 50vh;
+    width: 65vw;
+    position: absolute;
+    color: chartreuse;
+}
+.Aside {
+    border-style: solid;
+    height: 50vh;
+    width: 17.2vw;
+    margin-left: 71.4vw;
+    position: absolute;
+    color: brown;
+    
+}
+.Section-Left {
+    border-style: solid;
+    height: 15vh;
+    width: 41vw;
+    position: absolute;
+    margin-top: 51.5vh;
+    margin-right: 47.6vw;
+    color: darkgreen;
+}
+.Section-Right {
+    border-style: solid;
+    height: 15vh;
+    width: 41vw;
+    position: absolute;
+    margin-top: 51.5vh;
+    margin-left: 47.6vw;
+    color: crimson;
+}
+.Footer {
+    border-style: solid;
+    height: 10vh;
+    margin-top: 69.1vh;
+}
+
